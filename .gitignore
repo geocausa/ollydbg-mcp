@@ -7,3 +7,12 @@ __pycache__/
 *.lib
 *.o
 build/
+
+# Python development and packaging output
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+*.egg-info/
